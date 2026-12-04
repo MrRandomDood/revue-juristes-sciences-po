@@ -246,6 +246,8 @@ main { min-height: 60vh; }
 .prose table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; }
 .prose td, .prose th { border: 1px solid var(--line); padding: 6px 10px; }
 .prose a { word-break: break-word; }
+/* A paragraph that is only bold text is a section title: don't stretch it to the full width. */
+.prose p:has(> strong:only-child) { text-align: left; }
 /* Footnotes written as [^1] look like the imported Wix ones: "[1]" in the text, "[1] …" at the end. */
 .prose sup:has(> a[data-footnote-ref]) { font-size: inherit; vertical-align: baseline; }
 .prose a[data-footnote-ref]::before { content: '['; }
